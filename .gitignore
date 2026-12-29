@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive configuration
+.env
+.env.*
+
+# Original datasets and generated images
+dataset/
+processed_images/
+landmark_img/
+test_queries/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Dataset metadata generated locally
+dataset.csv
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+weights/
+
+# Generated files
+*.pkl
+!campus_graph.pkl
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

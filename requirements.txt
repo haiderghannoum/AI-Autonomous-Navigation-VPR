@@ -1,0 +1,12 @@
+# Deep Learning
+torch==2.2.2
+torchvision==0.17.2
+
+# Data Processing
+numpy==1.26.4
+pandas==3.0.3
+opencv-python==4.13.0.92
+Pillow==12.2.0
+
+# Telegram Bot
+python-telegram-bot==22.7
